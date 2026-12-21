@@ -1,3 +1,6 @@
--- This module serves as the root of the `Grammar` library.
--- Import modules here that should be built as part of the library.
-import Grammar.Basic
+import Grammar.String
+import Grammar.Base
+import Grammar.Term
+import Grammar.Literal
+import Grammar.LinearProduct
+import Grammar.Sum

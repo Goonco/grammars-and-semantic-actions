@@ -1,7 +1,5 @@
-import Grammar.Literal
-import Grammar.LinearProduct
-import Grammar.Term
-import Grammar.Sum
+import Grammar
+open Grammar
 
 inductive Alphabet : Type where
   | a
@@ -9,7 +7,6 @@ inductive Alphabet : Type where
   | c
 
 open Alphabet
-open Grammar
 
 def f : ＂ a ＂ ⊗ ＂ b ＂ ⊢ ＂ a ＂ ⊗ ＂ b ＂ ⊕ ＂ c ＂ :=
   inl
